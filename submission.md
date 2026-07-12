@@ -21,14 +21,11 @@ The idea was born from the "passion" theme: football fans express their love for
 
 ## Demo
 
-<!-- TODO: Replace with your deployed URL after deploying to Vercel/Netlify -->
-[Live Demo](https://your-deployed-url.vercel.app)
+[Live Demo](https://rivalryroast.vercel.app/)
 
 ## Code
 
-<!-- TODO: Replace with your GitHub repo URL -->
-
-{% embed https://github.com/your-username/rivalryroast %}
+{% embed https://github.com/barunaxyz/rivalryroast %}
 
 ## How I Built It
 
